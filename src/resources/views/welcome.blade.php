@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cafezinho Arqclub</title>
+    <title>Isa Atende</title>
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.bunny.net">
@@ -15,7 +15,7 @@
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 
-<body class="bg-black text-white font-sans flex flex-col min-h-screen"
+<body class="text-white font-sans flex flex-col min-h-screen" style="background-color: #42403eff;"
     x-data="{
           openLoginModal: {{ ($errors->has('email') && old('email')) ? 'true' : 'false' }},
           openCadastroModal: {{ session('openCadastroModal', false) ? 'true' : 'false' }}
@@ -36,7 +36,7 @@
             <div class="container mx-auto px-6 md:px-12 flex flex-col-reverse md:flex-row items-center justify-between">
                 <div class="w-full md:w-[55%] space-y-6 text-center md:text-left">
                     <h1 class="text-4xl md:text-6xl font-bold leading-tight">
-                        <b class="text-amber-600">Bem-vinda</b> a sua comunidade de trabalho e aprendizado coletivo em arquitetura!
+                        <b class="text-amber-600">Bem-vindo</b> à sua comunidade de apoio e aprendizado em desenvolvimento infantil!
                     </h1>
                     <button
                         @click="openLoginModal = true"
@@ -51,7 +51,7 @@
                         Criar uma conta
                     </a>
                 </div>
-                <div class="w-2/3 md:w-1/3 mb-10 md:mb-0 flex justify-center bg-amber-600 rounded-full">
+                <div class="w-2/3 md:w-1/3 flex justify-center">
                     <img src="{{ asset('img/background.png') }}" alt="Hero">
                 </div>
             </div>
@@ -61,7 +61,7 @@
     <x-btn-suporte />
 
     <footer class="text-gray-400 text-sm py-4 text-center">
-        @cafezinhoarqclub 2025
+        @fonoisadorafritsche
     </footer>
 </body>
 

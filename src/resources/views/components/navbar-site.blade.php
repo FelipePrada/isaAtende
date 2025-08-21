@@ -26,7 +26,7 @@
         </button>
 
         <!-- Link para o Instagram -->
-        <a href="https://www.instagram.com/cafezinhoarqclub/" target="_blank" class="hover:text-red-500">
+        <a href="https://www.instagram.com/fonoisadorafritsche/" target="_blank" class="hover:text-red-500">
             <i class="fab fa-instagram text-2xl"></i>
         </a>
     </nav>
