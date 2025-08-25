@@ -14,7 +14,13 @@
     <nav class="hidden md:flex space-x-8 items-center">
         <a href="/" class="hover:text-red-500">Início</a>
         <a href="/sobre" class="hover:text-red-500">Sobre</a>
+        @auth
         <a href="/fornecedor" class="hover:text-red-500">Sou Fornecedor/Prestador</a>
+        @endauth
+        @guest
+        <a  @click="openLoginModal = true" class="hover:text-red-500">Sou Fornecedor/Prestador</a>
+        @endguest
+        
 
         <!-- Botão de login quando o usuário não está autenticado -->
         <button id="login-btn" @click="openLoginModal = true" class="flex items-center space-x-1 hover:text-amber-600">
