@@ -15,10 +15,10 @@
         <a href="/" class="hover:text-red-500">Início</a>
         <a href="/sobre" class="hover:text-red-500">Sobre</a>
         @auth
-        <a href="/fornecedor" class="hover:text-red-500">Sou Fornecedor/Prestador</a>
+        <a href="/fornecedor" class="hover:text-red-500">Planos/Assinaturas</a>
         @endauth
         @guest
-        <a  @click="openLoginModal = true" class="hover:text-red-500">Sou Fornecedor/Prestador</a>
+        <a  @click="openLoginModal = true" class="hover:text-red-500">Planos/Assinaturas</a>
         @endguest
         
 
