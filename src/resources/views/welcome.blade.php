@@ -36,7 +36,8 @@
             <div class="container mx-auto px-6 md:px-12 flex flex-col-reverse md:flex-row items-center justify-between">
                 <div class="w-full md:w-[55%] space-y-6 text-center md:text-left">
                     <h1 class="text-4xl md:text-6xl font-bold leading-tight">
-                        <b class="text-amber-600">Bem-vindo</b> à sua comunidade de apoio e aprendizado em desenvolvimento infantil!
+                        <!-- <b class="text-amber-600">Bem-vindo</b> à sua comunidade de apoio e aprendizado em desenvolvimento infantil! -->
+                        <b class="text-amber-600">Orientações</b>  rápidas e práticas para facilitar o seu dia a dia e do seu pequeno.
                     </h1>
                     <button
                         @click="openLoginModal = true"
@@ -57,10 +58,37 @@
             </div>
         </section>
     </main>
+   
+    <main class="flex-grow flex flex-col items-center justify-center text-center p-12 space-y-6 mt-56 bg-black" style="margin-top: 2em;">
+    <section class="flex flex-col md:flex-row items-center text-white md:space-x-12" style="margin-top: 5em;">
+        <!-- Nova seção: Apresentação -->
+        <div class="w-full md:w-1/2 text-left space-y-6">
+            <h2 class="text-2xl font-bold text-amber-600">Quem é a Fono Isa</h2>
+            <p>Isadora Fritsche é a fonoaudióloga que vai atuar no app, oferecendo orientações especializadas e práticas para pais, responsáveis e educadores.</p>
+
+            <h2 class="text-2xl font-bold text-amber-600">Propósito do App</h2>
+            <p>O Isa Orienta fornece orientações personalizadas sobre desenvolvimento infantil, com vídeos, PDFs e checklists, ajudando pais e educadores a estimular a linguagem, comportamento e interação social das crianças de forma prática e segura.</p>
+
+            <h2 class="text-2xl font-bold text-amber-600">Público-alvo</h2>
+            <ul class="list-disc list-inside">
+                <li>Pais ou responsáveis de crianças pequenas que enfrentam dificuldades para estimular o desenvolvimento.</li>
+                <li>Educadores de creches e pré-escolas que buscam orientações práticas para adaptar atividades e melhorar a comunicação com a família.</li>
+            </ul>
+        </div>
+
+        <!-- Imagem da Isa mais bonita, centralizada e redonda -->
+        <div class="w-full md:w-1/2 flex justify-center mt-8 md:mt-0">
+            <img src="{{ asset('img/fotoisa.png') }}" alt="Foto Isa"
+                 class="w-64 h-64 md:w-72 md:h-72 object-cover rounded-full border-4 border-amber-600 shadow-lg mx-auto">
+        </div>
+    </section>
+</main>
+
+
 
     <x-btn-suporte />
 
-    <footer class="text-gray-400 text-sm py-4 text-center">
+    <footer class="text-gray-400 text-sm py-4 text-center bg-black">
         @fonoisadorafritsche
     </footer>
 </body>
