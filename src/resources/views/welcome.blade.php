@@ -32,7 +32,7 @@
     </x-modals.cadastro>
 
     <!-- Hero Section -->
-    <section class="pt-16 min-h-screen bg-gradient-to-br from-white to-yellow-50 flex items-center">
+    <section class="pt-16 min-h-screen bg-gradient-to-b from-white to-yellow-0 flex items-center">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
             <div class="grid lg:grid-cols-2 gap-12 items-center">
                 <div class="animate-on-scroll">
@@ -60,7 +60,7 @@
 
                     <div class="flex flex-col sm:flex-row gap-4">
                         <a href="#materiais" class="bg-yellow-600 text-white px-8 py-4 rounded-full font-semibold hover:bg-yellow-700 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg text-center">
-                            Ver Materiais
+                            Ver Planos
                         </a>
                         <a href="#sobre" class="border-2 border-yellow-600 text-yellow-600 px-8 py-4 rounded-full font-semibold hover:bg-yellow-600 hover:text-white transition-all duration-300 hover:-translate-y-1 text-center">
                             Conhecer a Dra. Isa
@@ -88,21 +88,18 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid lg:grid-cols-2 gap-12 items-center">
                 <div class="animate-on-scroll relative">
-                    <img src="https://images.pexels.com/photos/5452268/pexels-photo-5452268.jpeg?auto=compress&cs=tinysrgb&w=800"
+                    <img src="{{ asset('img/fotoisa.png') }}"
                         alt="Isa Atende"
                         class="w-full h-96 object-cover rounded-3xl shadow-xl">
-                    <div class="absolute top-6 right-6 bg-yellow-600 text-white p-4 rounded-2xl shadow-lg text-center">
-                        <div class="text-2xl font-bold">15+</div>
-                        <div class="text-sm opacity-90">anos de experiência</div>
-                    </div>
                 </div>
 
                 <div class="animate-on-scroll">
                     <h2 class="text-4xl font-bold text-gray-900 mb-6">
-                        Olá, eu sou a <span class="text-yellow-600">Isa Atende</span>
+                        Quem é a <span class="text-yellow-600">Fono Isa</span>
                     </h2>
+                    
                     <p class="text-xl text-gray-600 mb-8">
-                        Fonoaudióloga especializada em desenvolvimento infantil, com mais de 15 anos ajudando crianças e orientando pais.
+                    Isadora Fritsche é a fonoaudióloga que vai atuar no app, oferecendo orientações especializadas e práticas para pais, responsáveis e educadores.
                     </p>
 
                     <div class="grid sm:grid-cols-2 gap-6 mb-8">
@@ -110,21 +107,35 @@
                             <i class="fas fa-graduation-cap text-2xl text-yellow-600 mt-1"></i>
                             <div>
                                 <h4 class="font-semibold text-gray-900 mb-1">Formação</h4>
-                                <p class="text-gray-600 text-sm">Fonoaudiologia - USP<br>Especialização em Linguagem Infantil</p>
+                                <p class="text-gray-600 text-sm">Bacharelado em Fonoaudiologia - Universidade do Vale do Itajaí;<br>Pós - Graduanda em Avaliação e Terapia em Linguagem Infantil.</p>
                             </div>
                         </div>
                         <div class="flex items-start space-x-4">
                             <i class="fas fa-certificate text-2xl text-yellow-600 mt-1"></i>
                             <div>
                                 <h4 class="font-semibold text-gray-900 mb-1">Certificações</h4>
-                                <p class="text-gray-600 text-sm">CRFa 2-12345<br>Membro da SBFa</p>
+                                <p class="text-gray-600 text-sm">CRFa 3-12769;<br>Curso de Aplicadores ABA - CBI of Miami.</p>
                             </div>
                         </div>
                     </div>
+                </div>
 
-                    <p class="text-gray-600 leading-relaxed">
-                        Acredito que os pais são os melhores terapeutas dos seus filhos quando têm as ferramentas certas. Por isso, criei materiais práticos e acessíveis para que você possa estimular o desenvolvimento do seu filho em casa, de forma natural e divertida.
-                    </p>
+                <div class="sm:col-span-2 grid sm:grid-cols-2 gap-6 mb-8 text-gray-600">
+                    <div class="flex items-start space-x-4">
+                        <i class="fas fa-hand-holding-heart text-2xl text-yellow-600 mt-1"></i>
+                        <div>
+                            <h4 class="font-semibold text-gray-900 mb-1">Propósito do App</h4>
+                            <p>O Isa Orienta fornece orientações personalizadas sobre desenvolvimento infantil, com vídeos, PDFs e checklists, ajudando pais e educadores a estimular a linguagem, comportamento e interação social das crianças de forma prática e segura.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-4">
+                        <i class="fas fa-users text-2xl text-yellow-600 mt-1"></i>
+                        <div>
+                            <h4 class="font-semibold text-gray-900 mb-1">Público-alvo</h4>
+                            <p>Pais ou responsáveis de crianças pequenas que enfrentam dificuldades para estimular o desenvolvimento.</p>
+                            <p>Educadores de creches e pré-escolas que buscam orientações práticas para adaptar atividades e melhorar a comunicação com a família.</p>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
@@ -474,7 +485,7 @@
 
     <x-btn-suporte />
 
-    <footer class="text-gray-400 text-sm py-4 text-center bg-black">
+    <footer class="text-gray-400 text-sm py-4 text-center">
         @fonoisadorafritsche
     </footer>
 </body>

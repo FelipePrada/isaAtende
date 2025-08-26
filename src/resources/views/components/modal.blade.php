@@ -17,7 +17,7 @@
         x-ref="modalContent"
         @mousedown.stop
         @mouseup.stop
-        class="relative bg-gray-900 rounded-lg w-{{ $width }} max-w-{{ $maxWidth }} max-h-full overflow-y-auto scroll-touch {{ $name == 'openPostModal' ? '' : 'p-6' }} custom-scroll">
+        class="relative bg-white rounded-lg w-{{ $width }} max-w-{{ $maxWidth }} max-h-full overflow-y-auto scroll-touch {{ $name == 'openPostModal' ? '' : 'p-6' }} custom-scroll">
         
         <button
             @click="event.stopPropagation(); event.preventDefault(); {{ $name }} = false; window.dispatchEvent(new CustomEvent('modal-closed', { detail: '{{ $name }}' }))"
