@@ -15,9 +15,8 @@ return new class extends Migration {
 
         DB::table('profiles')->insert([
             ['name' => 'admin'],
-            ['name' => 'arquiteta'],
-            ['name' => 'prestador'],
-            ['name' => 'fornecedor'],
+            ['name' => 'pai'],
+            ['name' => 'escola'],
         ]);
     }
 

@@ -4,12 +4,12 @@
         @csrf
         <div class="mb-4">
             <x-input-label for="email" :value="__('E-mail')" class="text-gray-600" />
-            <x-text-input id="email" class="block mt-1 w-full bg-gray-900 border-gray-700" type="text" name="email" :value="old('email')" required autofocus autocomplete="email" />
+            <x-text-input id="email" class="block mt-1 w-full" type="text" name="email" :value="old('email')" required autofocus autocomplete="email" />
             <x-input-error :messages="$errors->get('email')" class="mt-2" />
         </div>
         <div class="mb-4">
             <x-input-label for="password" :value="__('Senha')" class="text-gray-600" />
-            <x-text-input id="password" class="block mt-1 w-full bg-gray-900 border-gray-700" type="password" name="password" :value="old('password')" required autofocus autocomplete="password" />
+            <x-text-input id="password" class="block mt-1 w-full" type="password" name="password" :value="old('password')" required autofocus autocomplete="password" />
             <x-input-error :messages="$errors->get('password')" class="mt-2" />
         </div>
         <div class="block mt-4">

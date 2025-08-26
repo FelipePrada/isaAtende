@@ -1,6 +1,6 @@
 <x-modal name="openCadastroModal" :width="'full'" :maxWidth="'md'">
     <h2 class="text-2xl font-bold mb-4 text-black text-center">Cadastro - Isa Atende</h2>
-    <form method="POST" action="{{ route('register.store') }}" x-data="{ tipoSelecionado: 'pais' }">
+    <form method="POST" action="{{ route('register.store') }}">
         @csrf
 
         <!-- Nome -->
@@ -46,77 +46,13 @@
 
         <!-- Seletor Pais/Cuidadores ou Escola -->
         <div class="mt-4">
-            <x-input-label for="tipo" :value="__('Você é: *')" />
-            <select id="tipo" name="tipo" class="block mt-1 w-full bg-white border-black/10 shadow-sm text-gray-600 focus:border-yellow-500 focus:ring-yellow-500 rounded-md"
-                    x-model="tipoSelecionado" required>
+            <x-input-label for="profile" :value="__('Você é: *')" />
+            <select id="profile" name="profile" class="block mt-1 w-full bg-white border-black/10 shadow-sm text-gray-600 focus:border-yellow-500 focus:ring-yellow-500 rounded-md" required>
                 <option value="">Selecione</option>
-                <option value="pais">Pai / Cuidador</option>
-                <option value="escola">Escola</option>
+                <option value="2">Pai / Cuidador</option>
+                <option value="3">Escola</option>
             </select>
-            <x-input-error :messages="$errors->get('tipo')" class="mt-2" />
-        </div>
-
-        <!-- Formulário específico para Pais/Cuidadores -->
-        <div class="mt-6 space-y-6" x-show="tipoSelecionado === 'pais'">
-
-            <!-- Pergunta 1 -->
-            <div>
-                <x-input-label :value="__('1. Qual a faixa etária do seu filho(a)?')" />
-                <select name="faixa_etaria" class="block w-full bg-white border-black/10 shadow-sm text-gray-600 focus:border-yellow-500 focus:ring-yellow-500 rounded-md">
-                    <option value="0">Não se aplica</option>    
-                    <option value="1">0 a 11 meses</option>
-                    <option value="2">1 ano a 1 ano e 6 meses</option>
-                    <option value="3">1 ano e 7 meses a 1 ano e 11 meses</option>
-                    <option value="4">2 anos a 2 anos e 5 meses</option>
-                    <option value="5">2 anos e 6 meses a 2 anos e 11 meses</option>
-                    <option value="6">3 anos a 3 anos e 5 meses</option>
-                    <option value="7">3 anos e 6 meses a 3 anos e 11 meses</option>
-                    <option value="8">4 anos a 4 anos e 5 meses</option>
-                    <option value="9">4 anos e 6 meses a 4 anos e 11 meses</option>
-                    <option value="10">5 anos a 5 anos e 5 meses</option>
-                    <option value="11">5 anos e 6 meses a 5 anos e 11 meses</option>
-                </select>
-            </div>
-
-            <!-- Pergunta 2 -->
-            <div>
-                <x-input-label :value="__('2. Quais formas de comunicação seu filho(a) utiliza com mais frequência?')" />
-                <select name="comunicacao" class="block w-full bg-white border-black/10 shadow-sm text-gray-600 focus:border-yellow-500 focus:ring-yellow-500 rounded-md">
-                    <option value="ambos">Ambos</option>
-                    <option value="gestual">Gestual</option>
-                    <option value="sons">Sons ou balbucios</option>
-                    <option value="palavras">Palavras isoladas</option>
-                    <option value="frases-curtas">Frases curtas (até 2-3 palavras)</option>
-                    <option value="frases-longas">Frases maiores (4+ palavras)</option>
-                </select>
-            </div>
-
-            <!-- Pergunta 3 -->
-            <div>
-                <x-input-label :value="__('3. Seu filho(a) já recebeu algum diagnóstico?')" />
-                <select name="diagnostico" class="block w-full bg-white border-black/10 shadow-sm text-gray-600 focus:border-yellow-500 focus:ring-yellow-500 rounded-md">
-                    <option value="atraso">Atraso de fala e linguagem / Desenvolvimento Global</option>
-                    <option value="tdl">Transtorno do Desenvolvimento de Linguagem (TDL)</option>
-                    <option value="tea">Transtorno do Espectro Autista (TEA)</option>
-                    <option value="aprendizagem">Transtorno de Aprendizagem</option>
-                    <option value="pc">Paralisia Cerebral</option>
-                    <option value="deficiencia">Deficiência Intelectual</option>
-                    <option value="sindrome">Síndromes genéticas</option>
-                    <option value="nenhum">Nenhum diagnóstico</option>
-                    <option value="avaliacao">Em processo de avaliação/investigação</option>
-                    <option value="naoinformar">Prefiro não informar</option>
-                </select>
-            </div>
-
-            <!-- Pergunta 4 -->
-            <div>
-                <x-input-label :value="__('4. O que você gostaria de receber de material para usar em casa?')" />
-                <select name="material" class="block w-full bg-white border-black/10 shadow-sm text-gray-600 focus:border-yellow-500 focus:ring-yellow-500 rounded-md">
-                    <option value="celular">Rotina do uso do celular e TV</option>
-                    <option value="desfralde">Como desfraldar de forma gentil?</option>
-                    <option value="chupeta">História da fadinha da chupeta</option>
-                </select>
-            </div>
+            <x-input-error :messages="$errors->get('profile')" class="mt-2" />
         </div>
 
         <!-- Senha -->

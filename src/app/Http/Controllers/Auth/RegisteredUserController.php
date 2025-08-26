@@ -52,12 +52,10 @@ class RegisteredUserController extends Controller
             'name' => ['required', 'string', 'max:255'],
             'c_email' => ['required', 'string', 'lowercase', 'email', 'max:255', 'unique:' . User::class . ',email'],
             'cpf' => ['required', 'string', new Cpf(), 'unique:' . User::class],
-            'c_password' => ['required', 'confirmed', Rules\Password::defaults()],
             'birthdate' => ['required', 'date', 'before:today'],
             'phone' => ['required', 'string', 'max:255'],
-            'socials' => ['required', 'string', 'max:255'],
-            'to_learn' => ['nullable', 'string'],
-            'to_teach' => ['nullable', 'string'],
+            'profile' => ['required', 'integer', 'exists:profiles,id'],
+            'c_password' => ['required', 'confirmed', Rules\Password::defaults()],
         ]);
     
         if ($validator->fails()) {
@@ -71,10 +69,7 @@ class RegisteredUserController extends Controller
             'password' => Hash::make($data['c_password']),
             'birthdate' => $data['birthdate'],
             'phone' => $data['phone'],
-            'socials' => $data['socials'],
-            'to_learn' => $data['to_learn'],
-            'to_teach' => $data['to_teach'],
-            'profile_id' => 2,
+            'profile_id' => $data['profile'],
         ]);
 
         event(new Registered($user));
