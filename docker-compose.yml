@@ -10,7 +10,7 @@ services:
       bash -c "
         composer install &&
         php artisan config:clear &&
-        php artisan migrate &&
+        php artisan migrate --force &&
         php-fpm
       "
     networks:
