@@ -15,7 +15,7 @@
                         {{ __('Eventos') }}
                     </x-nav-link>
                     <x-nav-link :href="url('/' . Auth::user()->slug)" :active="request()->routeIs('profile.show')">
-                        {{ __('Meu Perfil') }}
+                        {{ __('Perfil/Planos') }}
                     </x-nav-link>
                     @if (!auth()->user()?->isSupplier())
                     <x-nav-link :href="'https://chat.whatsapp.com/Cijf6ivTX5MHFsSljq3maV'" :target="'_blank'">
@@ -183,7 +183,7 @@
                 {{ __('Eventos') }}
             </x-responsive-nav-link>
             <x-responsive-nav-link :href="url('/' . Auth::user()->slug)" :active="request()->routeIs('profile.show')">
-                {{ __('Meu Perfil') }}
+                {{ __('Perfil/Planos') }}
             </x-responsive-nav-link>
             @if (!auth()->user()?->isSupplier())
             <x-responsive-nav-link :href="'https://chat.whatsapp.com/Cijf6ivTX5MHFsSljq3maV'" :target="'_blank'">

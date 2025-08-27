@@ -36,7 +36,7 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
             <div class="grid lg:grid-cols-2 gap-12 items-center">
                 <div class="animate-on-scroll">
-                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight mb-6">
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight mb-6" style="margin-top: 6rem;">
                         Ajude seu filho a <span class="text-yellow-600 relative">falar melhor<span class="absolute bottom-0 left-0 w-full h-1 bg-yellow-600 rounded"></span></span> com materiais práticos
                     </h1>
                     <p class="text-xl text-gray-600 mb-8 leading-relaxed">

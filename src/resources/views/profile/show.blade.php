@@ -226,23 +226,103 @@
                 @endif
 
             </aside>
-            <!-- Coluna publicações: largura 2/3, alinhada à direita -->
-            <section class="md:w-2/3 md:mr-4">
-                <h2 class="text-xl font-semibold mb-4">Publicações</h2>
+<!-- Sessão de Planos (Dark Style com botões verdes e sem datas) -->
+<section class="w-full mt-12">
+    <h2 class="text-2xl md:text-3xl font-bold text-white mb-8">Planos de Supervisão</h2>
 
-                <div x-data="infiniteScroll('profile-posts', '{{ route('profile.show', $user->slug) }}?page=')" x-init="init()">
-                    <div id="profile-posts" class="max-w-3xl">
-                        @include('partials.posts', ['unseenPosts' => $posts])
-                    </div>
-                    <div id="loader-profile-posts" class="text-center my-4 text-white hidden">Carregando mais publicações...</div>
-                </div>
-            </section>
+    <!-- Plano Escola -->
+    <div class="bg-gray-900 rounded-3xl p-8 shadow-xl border border-gray-700 mb-12">
+        <h3 class="text-2xl font-bold text-white mb-4">Escola</h3>
+        <p class="text-gray-300 mb-6">
+            Este plano é voltado para instituições escolares, oferecendo acompanhamento completo e personalizado
+            para professores e equipes pedagógicas. O valor inclui a supervisão, materiais e relatórios.
+        </p>
+        <div class="text-3xl font-bold text-indigo-400 mb-6">R$ 199,99</div>
+
+        <!-- Botão -->
+        <button
+           class="plan-btn w-full bg-green-600 text-white py-3 rounded-xl font-semibold hover:bg-green-500 transition">
+            Assinar Plano Escola
+        </button>
+
+        <!-- Aviso pós-assinatura -->
+        <p class="text-sm text-gray-400 mt-4">
+            Após a assinatura, você receberá informações detalhadas sobre a plataforma utilizada, duração do encontro
+            e orientações adicionais.
+        </p>
+    </div>
+
+    <!-- Planos Pais/Cuidadores -->
+    <div class="bg-gray-900 rounded-3xl p-8 shadow-xl border border-gray-700">
+        <h3 class="text-2xl font-bold text-white mb-4">Pais / Cuidadores</h3>
+        <p class="text-gray-300 mb-8">
+            Escolha o plano que melhor se adapta à sua necessidade. Cada opção inclui encontros ao vivo e suporte
+            exclusivo. Veja as diferenças abaixo:
+        </p>
+
+        <div class="grid gap-8 md:grid-cols-3">
+            <!-- Premium -->
+            <div class="border border-gray-700 bg-gray-800 rounded-2xl p-6 shadow hover:shadow-lg transition">
+                <h4 class="text-xl font-bold text-white mb-2">Premium</h4>
+                <div class="text-2xl font-bold text-indigo-400 mb-4">R$ 39,90</div>
+                <p class="text-gray-300 mb-6">Plano inicial com supervisões mensais e suporte básico.</p>
+
+                <button
+                    class="plan-btn w-full bg-green-600 text-white py-3 rounded-xl font-semibold hover:bg-green-800 transition-colors duration-300">
+                    Assinar Premium
+                </button>
+            </div>
+
+            <!-- Plus -->
+            <div class="border border-gray-700 bg-gray-800 rounded-2xl p-6 shadow hover:shadow-lg transition">
+                <h4 class="text-xl font-bold text-white mb-2">Plus</h4>
+                <div class="text-2xl font-bold text-indigo-400 mb-4">R$ 69,90</div>
+                <p class="text-gray-300 mb-6">Inclui encontros quinzenais, suporte estendido e materiais extras.</p>
+
+                <button
+                    class="plan-btn w-full bg-green-600 text-white py-3 rounded-xl font-semibold hover:bg-green-800 transition-colors duration-300">
+                    Assinar Plus
+                </button>
+            </div>
+
+            <!-- Avançado -->
+            <div class="border border-gray-700 bg-gray-800 rounded-2xl p-6 shadow hover:shadow-lg transition">
+                <h4 class="text-xl font-bold text-white mb-2">Avançado</h4>
+                <div class="text-2xl font-bold text-indigo-400 mb-4">R$ 119,90</div>
+                <p class="text-gray-300 mb-6">Supervisão semanal com suporte completo e relatórios personalizados.</p>
+
+                <button
+                     class="plan-btn w-full bg-green-600 text-white py-3 rounded-xl font-semibold hover:bg-green-800 transition-colors duration-300">
+                    Assinar Avançado
+                </button>
+            </div>
+        </div>
+
+        <!-- Aviso pós-assinatura -->
+        <p class="text-sm text-gray-400 mt-6">
+            Após a assinatura, você receberá informações detalhadas sobre a plataforma utilizada, duração do encontro
+            e orientações adicionais.
+        </p>
+    </div>
+</section>
+
 
         </div>
     </div>
 </x-app-layout>
 
 <script>
+    const botoes = document.querySelectorAll(".plan-btn");
+
+   botoes.forEach(botao => {
+    botao.addEventListener("mouseover", () => {
+      botao.style.backgroundColor = "#065f46"; // verde escuro
+    });
+
+    botao.addEventListener("mouseout", () => {
+      botao.style.backgroundColor = "#16a34a"; // verde padrão (green-600)
+    });
+  });
     function keywordsComponent(initialKeywords = []) {
         return {
             keywords: initialKeywords,
