@@ -21,7 +21,7 @@
         
         <button
             @click="event.stopPropagation(); event.preventDefault(); {{ $name }} = false; window.dispatchEvent(new CustomEvent('modal-closed', { detail: '{{ $name }}' }))"
-            class="absolute top-4 right-4 text-white hover:text-amber-500 text-2xl font-bold z-50">
+            class="absolute top-4 right-4 text-red-400 hover:text-terracota-500 text-2xl font-bold z-50">
             &times;
         </button>
 

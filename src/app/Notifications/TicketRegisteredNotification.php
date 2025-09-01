@@ -33,6 +33,6 @@ class TicketRegisteredNotification extends Notification {
             ->line('Este é o seu código de ingresso: ')
             ->action($this->ticketCode, '')
             ->line('Apresente este código na entrada do evento.')
-            ->salutation('Atenciosamente, Cafezinho Arqclub');
+            ->salutation('Atenciosamente, Isa Orienta');
     }
 }

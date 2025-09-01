@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sobre o Isa Atende</title>
+    <title>Sobre o Isa Orienta</title>
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.bunny.net">
@@ -26,13 +26,12 @@
     <!-- Modal de Cadastro -->
     <x-modals.cadastro @close-modal="openCadastroModal = false"></x-modals.cadastro>
 
-    <!-- SEÇÃO SOBRE O ISA ATENDE -->
     <section class="bg-black text-white px-6 py-28 flex flex-col justify-center items-center">
         <div class="max-w-3xl mx-auto text-center">
-            <h2 class="text-4xl md:text-5xl font-bold text-amber-600 mb-8">Sobre o Isa Atende</h2>
+            <h2 class="text-4xl md:text-5xl font-bold text-terracota-600 mb-8">Sobre o Isa Orienta</h2>
 
             <p class="text-lg leading-relaxed mb-4 text-justify">
-                O <b>Isa Atende</b> é um aplicativo desenvolvido para apoiar pais, responsáveis e educadores na jornada do desenvolvimento infantil.
+                O <b>Isa Orienta</b> é um aplicativo desenvolvido para apoiar pais, responsáveis e educadores na jornada do desenvolvimento infantil.
                 Através de orientações rápidas, vídeos, checklists e materiais práticos, oferecemos ferramentas que ajudam no estímulo da linguagem, comportamento e interação social das crianças.
             </p>
 
@@ -45,7 +44,7 @@
                  class="rounded-full shadow-lg  w-20 h-20 object-cover mx-auto">
 
             <p class="text-lg leading-relaxed mb-4 text-justify">
-                Mais do que um app, o <b>Isa Atende</b> é uma comunidade de apoio, que conecta famílias e educadores a orientações práticas,
+                Mais do que um app, o <b>Isa Orienta</b> é uma comunidade de apoio, que conecta famílias e educadores a orientações práticas,
                 sempre de forma acolhedora e descomplicada.
             </p>
 
@@ -53,7 +52,7 @@
                 <p class="text-lg font-semibold">Quer fazer parte dessa comunidade?</p>
                 <button
                     @click="openCadastroModal = true"
-                    class="mt-4 px-8 py-4 border-2 border-amber-600 text-amber-600 text-lg font-bold rounded-full bg-transparent hover:bg-amber-600 hover:text-white transition">
+                    class="mt-4 px-8 py-4 border-2 border-terracota-600 text-terracota-600 text-lg font-bold rounded-full bg-transparent hover:bg-terracota-600 hover:text-white transition">
                     Criar minha conta
                 </button>
             </div>
@@ -61,11 +60,11 @@
     </section>
 
     <!-- SEÇÃO PROPÓSITO -->
-    <section class="bg-amber-600 text-black px-6 py-28 flex flex-col justify-center items-center">
+    <section class="bg-terracota-600 text-black px-6 py-28 flex flex-col justify-center items-center">
         <div class="max-w-3xl mx-auto text-center">
             <h2 class="text-4xl md:text-5xl font-bold mb-8">Qual é o propósito?</h2>
             <p class="text-lg leading-relaxed mb-4 text-justify">
-                O <b>Isa Atende</b> nasceu para transformar dúvidas em segurança e inseguranças em práticas simples.
+                O <b>Isa Orienta</b> nasceu para transformar dúvidas em segurança e inseguranças em práticas simples.
                 Nosso propósito é oferecer clareza para famílias e professores sobre o desenvolvimento infantil,
                 garantindo que todos possam agir com confiança no dia a dia.
             </p>
@@ -92,9 +91,9 @@
                     Vem facilitar o dia a dia e garantir o melhor para o seu pequeno! ✨
                 </p>
                 <a
-                    href="https://wa.me/554891122520?text=Quero%20saber%20mais%20sobre%20o%20Isa%20Atende!"
+                    href="https://wa.me/554891122520?text=Quero%20saber%20mais%20sobre%20o%20Isa%20Orienta!"
                     target="_blank"
-                    class="mt-4 px-8 py-4 border-2 border-amber-600 text-amber-600 text-lg font-bold rounded-full bg-transparent hover:bg-amber-600 hover:text-white transition">
+                    class="mt-4 px-8 py-4 border-2 border-terracota-600 text-terracota-600 text-lg font-bold rounded-full bg-transparent hover:bg-terracota-600 hover:text-white transition">
                     Quero saber mais!
                 </a>
             </div>

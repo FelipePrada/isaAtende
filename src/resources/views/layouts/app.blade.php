@@ -22,7 +22,7 @@
 </head>
 
 <body class="font-sans antialiased">
-    <div class="min-h-screen bg-neutral-900" x-data="{ openFormPostModal: false, openFormRepostModal: false, openPostModal: false, openPeopleModal: false, openEventoModal: false, openConfirmModal: false }">
+    <div class="min-h-screen bg-terracota-50" x-data="{ openFormPostModal: false, openFormRepostModal: false, openPostModal: false, openPeopleModal: false, openEventoModal: false, openConfirmModal: false }">
         @include('layouts.navigation')
 
         <!-- Notifications -->

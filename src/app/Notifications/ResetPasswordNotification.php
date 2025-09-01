@@ -29,6 +29,6 @@ class ResetPasswordNotification extends Notification {
             ->action('Redefinir Senha', $resetUrl)
             ->line('Este link de redefinição de senha irá expirar em 60 minutos.')
             ->line('Se você não solicitou a redefinição de senha, nenhuma ação adicional é necessária.')
-            ->salutation('Atenciosamente, Cafezinho Arqclub');
+            ->salutation('Atenciosamente, Isa Orienta');
     }
 }

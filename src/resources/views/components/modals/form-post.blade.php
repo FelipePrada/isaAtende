@@ -21,7 +21,7 @@
                     id="content"
                     name="content"
                     x-model="form.content"
-                    class="block mt-2 w-full border-gray-300 bg-gray-900 border-gray-700 text-white rounded-md shadow-sm focus:border-amber-500 focus:ring-amber-500 p-3"
+                    class="block mt-2 w-full border-gray-300 bg-gray-900 border-gray-700 text-white rounded-md shadow-sm focus:border-terracota-500 focus:ring-terracota-500 p-3"
                     rows="4"></textarea>
                 <x-input-error :messages="$errors->get('content')" class="mt-2" />
             </div>

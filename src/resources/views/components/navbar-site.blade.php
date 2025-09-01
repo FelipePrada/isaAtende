@@ -2,16 +2,15 @@
     <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex justify-between items-center h-16">
             <div class="flex items-center space-x-2">
-                <i class="fas fa-comments text-2xl text-yellow-600"></i>
-                <span class="text-xl font-bold text-gray-900">Isa Atende</span>
+                <i class="fas fa-comments text-2xl text-terracota-500"></i>
+                <span class="text-xl font-bold text-gray-900">Isa Orienta</span>
             </div>
 
             <div class="hidden md:flex items-center space-x-8">
-                <a href="#sobre" class="text-gray-700 hover:text-yellow-600 font-medium transition-colors">Sobre</a>
-                <a href="#materiais" class="text-gray-700 hover:text-yellow-600 font-medium transition-colors">Planos/Assinaturas</a>
-                <a href="#depoimentos" class="text-gray-700 hover:text-yellow-600 font-medium transition-colors">Depoimentos</a>
-                <a href="#contato" class="bg-yellow-600 text-white px-6 py-2 rounded-full hover:bg-yellow-700 transition-all duration-300 hover:-translate-y-0.5">Contato</a>
-                <button id="login-btn" @click="openLoginModal = true" class="flex items-center space-x-1 text-gray-700 hover:text-yellow-600 font-medium transition-colors">
+                <a href="#sobre" class="text-gray-700 hover:text-terracota-500 font-medium transition-colors">Sobre</a>
+                <a href="#proposito" class="text-gray-700 hover:text-terracota-500 font-medium transition-colors">Propósito</a>
+                <a href="#contato" class="bg-terracota-500 text-white px-6 py-2 rounded-full hover:bg-terracota-700 transition-all duration-300 hover:-translate-y-0.5">Contato</a>
+                <button id="login-btn" @click="openLoginModal = true" class="flex items-center space-x-1 text-gray-700 hover:text-terracota-500 font-medium transition-colors">
                     <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                             d="M5.121 17.804A9.005 9.005 0 0112 15c2.122 0 4.078.74 5.616 1.804M15 10a3 3 0 11-6 0 3 3 0 016 0z" />
@@ -20,7 +19,7 @@
                 </button>
             </div>
 
-            <button class="md:hidden text-yellow-600 text-xl" id="mobile-menu-btn">
+            <button class="md:hidden text-terracota-500 text-xl" id="mobile-menu-btn">
                 <i class="fas fa-bars"></i>
             </button>
         </div>
@@ -28,11 +27,10 @@
         <!-- Mobile Menu -->
         <div class="md:hidden hidden" id="mobile-menu">
             <div class="px-2 pt-2 pb-3 space-y-1 bg-white border-t border-gray-100 text-center">
-                <a href="#sobre" class="block px-3 py-2 text-gray-700 hover:text-yellow-600 font-medium">Sobre</a>
-                <a href="#materiais" class="block px-3 py-2 text-gray-700 hover:text-yellow-600 font-medium">Planos/Assinaturas</a>
-                <a href="#depoimentos" class="block px-3 py-2 text-gray-700 hover:text-yellow-600 font-medium">Depoimentos</a>
-                <a href="#contato" class="block px-3 py-2 text-gray-700 hover:text-yellow-600 font-medium">Contato</a>
-                <button id="login-btn" @click="openLoginModal = true" class="mx-auto flex items-center justify-center space-x-1 text-gray-700 hover:text-yellow-600 font-medium transition-colors">
+                <a href="#sobre" class="block px-3 py-2 text-gray-700 hover:text-terracota-500 font-medium">Sobre</a>
+                <a href="#proposito" class="block px-3 py-2 text-gray-700 hover:text-terracota-500 font-medium">Propósito</a>
+                <a href="#contato" class="block px-3 py-2 text-gray-700 hover:text-terracota-500 font-medium">Contato</a>
+                <button id="login-btn" @click="openLoginModal = true" class="mx-auto flex items-center justify-center space-x-1 text-gray-700 hover:text-terracota-500 font-medium transition-colors">
                     <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                             d="M5.121 17.804A9.005 9.005 0 0112 15c2.122 0 4.078.74 5.616 1.804M15 10a3 3 0 11-6 0 3 3 0 016 0z" />

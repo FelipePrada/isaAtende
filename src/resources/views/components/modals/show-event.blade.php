@@ -60,7 +60,7 @@
                                     type="checkbox"
                                     :checked="participant.present"
                                     @change="togglePresence(participant)"
-                                    class="form-checkbox text-amber-500">
+                                    class="form-checkbox text-terracota-500">
                             </td>
                         </tr>
                     </template>

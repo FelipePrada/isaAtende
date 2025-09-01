@@ -13,19 +13,19 @@
 
             <div class="flex space-x-2">
                 <button @click.stop="openFormRepostModal = true; $dispatch('repost', { ...{{ $event->toJson() }}, type: 'event' })"
-                    class="text-white hover:text-amber-500">
+                    class="text-white hover:text-terracota-500">
                     <i class="fas fa-share"></i>
                 </button>
                 @if($showAdminButtons && auth()->user()?->isAdmin())
                 <button
                     @click.stop="$dispatch('open-participants-modal', { eventId: {{ $event->id }} })"
-                    class="text-white hover:text-amber-500"
+                    class="text-white hover:text-terracota-500"
                     title="Ver participantes">
                     <i class="fas fa-eye"></i>
                 </button>
                 <!-- Editar -->
                 <button @click.stop="openFormEventoModal = true; $dispatch('edit-event', {{ $event->toJson() }})"
-                    class="text-white hover:text-amber-500">
+                    class="text-white hover:text-terracota-500">
                     <i class="fas fa-edit"></i>
                 </button>
 

@@ -84,7 +84,7 @@ $isOwner = auth()->id() === $post->user_id;
                 <div class="flex items-center gap-2 flex-shrink-0">
                     {{-- Botão Editar --}}
                     <button
-                        class="text-xs text-yellow-400 hover:text-yellow-500"
+                        class="text-xs text-terracota-400 hover:text-terracota-500"
                         @mouseup.stop
                         @click.stop="openFormPostModal = true; $dispatch('edit-post', {{ json_encode([
                             'id' => $post->id,

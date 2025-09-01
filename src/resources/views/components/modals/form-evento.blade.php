@@ -53,7 +53,7 @@
 
             <div class="mt-4">
                 <x-input-label for="description" :value="__('Descrição do evento *')" class="text-white" />
-                <textarea x-model="form.description" id="description" name="description" class="block mt-1 w-full border-gray-300 bg-gray-900 border-gray-700 text-white rounded-md shadow-sm focus:border-amber-500 focus:ring-amber-500" rows="2">{{ old('description') }}</textarea>
+                <textarea x-model="form.description" id="description" name="description" class="block mt-1 w-full border-gray-300 bg-gray-900 border-gray-700 text-white rounded-md shadow-sm focus:border-terracota-500 focus:ring-terracota-500" rows="2">{{ old('description') }}</textarea>
                 <x-input-error :messages="$errors->get('description')" class="mt-2" />
             </div>
 

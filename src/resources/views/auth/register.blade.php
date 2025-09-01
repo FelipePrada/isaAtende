@@ -69,13 +69,13 @@
 
         <div class="mt-4">
             <x-input-label for="to_learn" :value="__('O que eu quero aprender?')" class="text-white" />
-            <textarea id="to_learn" name="to_learn" class="block mt-1 w-full border-gray-300 bg-gray-900 border-gray-700 text-white rounded-md shadow-sm focus:border-amber-500 focus:ring-amber-500" rows="2">{{ old('to_learn') }}</textarea>
+            <textarea id="to_learn" name="to_learn" class="block mt-1 w-full border-gray-300 bg-gray-900 border-gray-700 text-white rounded-md shadow-sm focus:border-terracota-500 focus:ring-terracota-500" rows="2">{{ old('to_learn') }}</textarea>
             <x-input-error :messages="$errors->get('to_learn')" class="mt-2" />
         </div>
 
         <div class="mt-4">
             <x-input-label for="to_teach" :value="__('O que eu posso ensinar?')" class="text-white" />
-            <textarea id="to_teach" name="to_teach" class="block mt-1 w-full border-gray-300 bg-gray-900 border-gray-700 text-white rounded-md shadow-sm focus:border-amber-500 focus:ring-amber-500" rows="2">{{ old('to_teach') }}</textarea>
+            <textarea id="to_teach" name="to_teach" class="block mt-1 w-full border-gray-300 bg-gray-900 border-gray-700 text-white rounded-md shadow-sm focus:border-terracota-500 focus:ring-terracota-500" rows="2">{{ old('to_teach') }}</textarea>
             <x-input-error :messages="$errors->get('to_teach')" class="mt-2" />
         </div>
 
@@ -94,7 +94,7 @@
         </div>
 
         <div class="flex items-center justify-end mt-4 gap-4">
-            <a class="underline text-sm text-white hover:text-gray-300 hover:text-white rounded-md focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-amber-500" href="/fornecedor">
+            <a class="underline text-sm text-white hover:text-gray-300 hover:text-white rounded-md focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-terracota-500" href="/fornecedor">
                 {{ __('É fornecedor/prestador?') }}
             </a>
 

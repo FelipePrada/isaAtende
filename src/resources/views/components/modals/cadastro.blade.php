@@ -1,5 +1,5 @@
 <x-modal name="openCadastroModal" :width="'full'" :maxWidth="'md'">
-    <h2 class="text-2xl font-bold mb-4 text-black text-center">Cadastro - Isa Atende</h2>
+    <h2 class="text-2xl font-bold mb-4 text-black text-center">Cadastro - Isa Orienta</h2>
     <form method="POST" action="{{ route('register.store') }}">
         @csrf
 
@@ -47,7 +47,7 @@
         <!-- Seletor Pais/Cuidadores ou Escola -->
         <div class="mt-4">
             <x-input-label for="profile" :value="__('Você é: *')" />
-            <select id="profile" name="profile" class="block mt-1 w-full bg-white border-black/10 shadow-sm text-gray-600 focus:border-yellow-500 focus:ring-yellow-500 rounded-md" required>
+            <select id="profile" name="profile" x-model="cadastroProfile" class="block mt-1 w-full bg-white border-black/10 shadow-sm text-gray-600 focus:border-terracota-500 focus:ring-terracota-500 rounded-md" required>
                 <option value="">Selecione</option>
                 <option value="2">Pai / Cuidador</option>
                 <option value="3">Escola</option>

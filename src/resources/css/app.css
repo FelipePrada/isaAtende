@@ -2,10 +2,6 @@
 @tailwind components;
 @tailwind utilities;
 
-input[type="date"].custom-datepicker-icon::-webkit-calendar-picker-indicator {
-    filter: invert(1); /* inverte a cor do ícone para branco */
-}
-
 .custom-scroll::-webkit-scrollbar {
   width: 8px;
 }

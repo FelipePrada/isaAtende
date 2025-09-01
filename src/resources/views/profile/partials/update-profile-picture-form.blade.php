@@ -1,10 +1,10 @@
 <section>
     <header>
-        <h2 class="text-lg font-medium text-amber-600">
+        <h2 class="text-lg font-medium text-terracota-800">
             {{ __('Foto de Perfil') }}
         </h2>
 
-        <p class="mt-1 text-sm text-gray-100">
+        <p class="mt-1 text-sm text-terracota-600">
             {{ __("Visualize/atualize a foto do seu perfil.") }}
         </p>
     </header>
@@ -27,9 +27,9 @@
 
         <!-- Campo de upload -->
         <div>
-            <x-input-label for="image" :value="__('Alterar foto do perfil')" class="text-white" />
+            <x-input-label for="image" :value="__('Alterar foto do perfil')" class="text-terracota-600" />
             <input id="image" type="file" name="image" accept="image/*"
-                class="block mt-1 w-full text-white bg-neutral-800 border border-white/20 rounded-md shadow-sm" />
+                class="block mt-1 w-full text-terracota-600 bg-terracota-200 border border-white/20 rounded-md shadow-sm" />
             <x-input-error :messages="$errors->get('image')" class="mt-2" />
         </div>
 

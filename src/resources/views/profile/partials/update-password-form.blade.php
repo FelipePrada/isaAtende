@@ -1,10 +1,10 @@
 <section>
     <header>
-        <h2 class="text-lg font-medium text-amber-600">
+        <h2 class="text-lg font-medium text-terracota-800">
             {{ __('Trocar a Senha') }}
         </h2>
 
-        <p class="mt-1 text-sm text-gray-100">
+        <p class="mt-1 text-sm text-terracota-600">
             {{ __('Para sua segurança use uma senha longa com números, letras maiúsculas/minúsculas e caracteres especiais.') }}
         </p>
     </header>

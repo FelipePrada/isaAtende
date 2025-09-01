@@ -7,11 +7,11 @@ const FORNECEDOR = 4;
 
 <section>
     <header>
-        <h2 class="text-lg font-medium text-amber-600">
+        <h2 class="text-lg font-medium text-terracota-800">
             {{ __('Informações do Perfil') }}
         </h2>
 
-        <p class="mt-1 text-sm text-gray-100">
+        <p class="mt-1 text-sm text-terracota-600">
             {{ __("Visualize/atualize as informações da sua conta.") }}
         </p>
     </header>
@@ -68,24 +68,6 @@ const FORNECEDOR = 4;
                 <x-text-input id="socials" name="socials" type="text" class="mt-1 block w-full" :value="old('socials', $user->socials)" />
                 <x-input-error class="mt-2" :messages="$errors->get('socials')" />
             </div>
-        </div>
-
-        <div class="mt-4">
-            <x-input-label for="link_1" :value="__('Link')" />
-            <x-text-input id="link_1" name="link_1" type="text" class="mt-1 block w-full" :value="old('link_1', $user->link_1)" />
-            <x-input-error class="mt-2" :messages="$errors->get('link_1')" />
-        </div>
-
-        <div>
-            <x-input-label for="to_learn" :value="__('O que eu quero aprender?')" />
-            <textarea id="to_learn" name="to_learn" class="block mt-1 w-full border-gray-300 bg-transparent border-white/20 text-white rounded-md shadow-sm focus:border-amber-500 focus:ring-amber-500" rows="2">{{ old('to_learn', $user->to_learn) }}</textarea>
-            <x-input-error :messages="$errors->get('to_learn')" class="mt-2" />
-        </div>
-
-        <div>
-            <x-input-label for="to_teach" :value="__('O que eu posso ensinar?')" />
-            <textarea id="to_teach" name="to_teach" class="block mt-1 w-full border-gray-300 bg-transparent border-white/20 text-white rounded-md shadow-sm focus:border-amber-500 focus:ring-amber-500" rows="2">{{ old('to_teach', $user->to_teach) }}</textarea>
-            <x-input-error :messages="$errors->get('to_teach')" class="mt-2" />
         </div>
         @endif
 

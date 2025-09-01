@@ -28,13 +28,13 @@
                 <p class="text-gray-700 whitespace-pre-line" x-text="form.description"></p>
                 <!-- <span
                     x-show="!form.can_register && !form.is_registered"
-                    class="bg-yellow-100 text-yellow-800 p-3 rounded my-4 block">
+                    class="bg-terracota-100 text-terracota-800 p-3 rounded my-4 block">
                     Você faltou em um evento anterior. Segundo as regras da comunidade, você não pode participar deste evento.
                     Mantenha sua frequência nos eventos para ter sua entrada sempre liberada. Obrigado ❤️
                 </span> -->
                 <span
                     x-show="!form.can_register && !form.is_registered"
-                    class="bg-yellow-100 text-yellow-800 p-3 rounded my-4 block">
+                    class="bg-terracota-100 text-terracota-800 p-3 rounded my-4 block">
                     Você ja retirou ingresso para esse evento, ou você faltou no evento anterior e, pelas regras da comunidade, não pode retirar ingresso para este evento. Mantenha sua frequência nos eventos para ter sua entrada sempre liberada. Obrigado ❤️
                 </span>
 

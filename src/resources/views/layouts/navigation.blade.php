@@ -1,10 +1,10 @@
-<nav x-data="navbar()" class="bg-black">
+<nav x-data="navbar()" class="backdrop-blur-sm bg-terracota-100 shadow-sm">
     <!-- Primary Navigation Menu -->
     <div class="mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex justify-between items-center">
             <div class="flex items-center">
                 <!-- Logo -->
-                <x-application-logo class="block h-9 w-auto fill-current text-gray-100" />
+                <x-application-logo class="block h-9 w-auto fill-current text-gray-800" />
 
                 <!-- Navigation Links -->
                 <div class="hidden space-x-8 sm:-my-px sm:ms-10 sm:flex">
@@ -32,7 +32,7 @@
                     x-model="query"
                     @input="searchUser()"
                     @focus="isSearching = true"
-                    class="w-full px-4 py-2 bg-transparent text-gray-200 border-0 border-b-2 border-gray-800 focus:outline-none focus:border-b-amber-600 focus:ring-0 focus:shadow-none"
+                    class="w-full px-4 py-2 bg-transparent text-gray-800 border-0 border-b-2 border-gray-200 focus:outline-none focus:border-b-terracota-400 focus:ring-0 focus:shadow-none"
                     placeholder="Pesquisar" />
                 <div
                     x-show="results.length > 0"
@@ -46,12 +46,12 @@
                             class="flex items-center gap-4 p-4 hover:bg-gray-800 transition-all">
                             <img :src="user.image" alt="Foto" class="w-10 h-10 rounded-full object-cover">
                             <div>
-                                <div class="text-base font-semibold text-white" x-text="capitalizeFirstLetter(user.name)"></div>
+                                <div class="text-base font-semibold text-gray-900" x-text="capitalizeFirstLetter(user.name)"></div>
                                 <template x-if="user.keywords && user.keywords.length > 0">
-                                    <div class="text-sm text-gray-400 mt-1">
+                                    <div class="text-sm text-gray-900 mt-1">
                                         <span x-html="user.keywords.map(kw => {
                                             if (kw.toLowerCase() === user.matched_keyword?.toLowerCase()) {
-                                                return `<span class='text-amber-600 font-semibold'>${kw}</span>`;
+                                                return `<span class='text-terracota-600 font-semibold'>${kw}</span>`;
                                             }
                                             return kw;
                                         }).join(', ')"></span>
@@ -66,7 +66,7 @@
                 <template x-if="results.length === 0 && query.length > 3 && isSearching">
                     <div class="fixed z-50 max-w-full w-full sm:max-w-[50vw] sm:w-[50vw] left-1/2 -translate-x-1/2 mt-2 bg-gray-900 rounded-lg shadow-lg max-h-[60vh] overflow-auto"
                         style="top: 4rem;">
-                        <div class="text-base font-semibold text-white h-20 flex items-center justify-center">
+                        <div class="text-base font-semibold text-gray-900 h-20 flex items-center justify-center">
                             Nenhum usuário encontrado
                         </div>
                     </div>
@@ -78,7 +78,7 @@
             <div class="hidden sm:flex sm:items-center sm:ms-6">
                 <x-dropdown align="right" width="48">
                     <x-slot name="trigger">
-                        <button class="inline-flex items-center px-3 py-2 border border-transparent leading-4 font-medium rounded-md text-gray-100 hover:text-gray-300 focus:outline-none transition ease-in-out duration-150">
+                        <button class="inline-flex items-center px-3 py-2 border border-transparent leading-4 font-medium rounded-md text-gray-800 hover:text-gray-300 focus:outline-none transition ease-in-out duration-150">
                             <img
                                 src="{{ Auth::user()->image_path ? asset('storage/' . Auth::user()->image_path) : asset('img/default-user.png') }}"
                                 alt="{{ Auth::user()->name }}"
@@ -120,7 +120,7 @@
                 </x-dropdown>
             </div>
 
-            <div x-data="notificationDropdown()" class="relative flex items-center text-white">
+            <div x-data="notificationDropdown()" class="relative flex items-center text-gray-900">
                 <button @click="toggle()" class="relative">
                     <i class="fas fa-bell"></i>
                     @if(auth()->user()->unreadNotifications->count())
@@ -144,7 +144,7 @@
                 >
                     @forelse($allNotifications as $notification)
                     <div class="p-2 border-b border-gray-950 transition duration-150 cursor-pointer flex items-center gap-2 divs-notification
-                        hover:bg-gray-950 {{ $notification->read_at ? 'text-gray-400' : 'text-white font-semibold' }}"
+                        hover:bg-gray-950 {{ $notification->read_at ? 'text-gray-900' : 'text-gray-900 font-semibold' }}"
                         @click="handleClick({{ $notification->data['post_id'] ?? 'null' }}, '{{ $notification->data['slug'] ?? 'null' }}')">
 
                         <img src="{{ $notification->data['user_image'] ?? asset('img/default-user.png') }}"
@@ -163,7 +163,7 @@
 
             <!-- Hamburger -->
             <div class="-me-2 flex items-center sm:hidden">
-                <button @click="open = ! open" class="inline-flex items-center justify-center p-2 rounded-md text-gray-100 hover:text-gray-300 hover:bg-gray-100 focus:outline-none focus:bg-gray-100 focus:text-gray-300 transition duration-150 ease-in-out">
+                <button @click="open = ! open" class="inline-flex items-center justify-center p-2 rounded-md text-gray-800 hover:text-gray-300 hover:bg-gray-100 focus:outline-none focus:bg-gray-100 focus:text-gray-300 transition duration-150 ease-in-out">
                     <svg class="h-6 w-6" stroke="currentColor" fill="none" viewBox="0 0 24 24">
                         <path :class="{'hidden': open, 'inline-flex': ! open }" class="inline-flex" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
                         <path :class="{'hidden': ! open, 'inline-flex': open }" class="hidden" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
@@ -204,7 +204,7 @@
 
                     <div>
                         <div class="font-medium text-base text-gray-300">{{ Auth::user()->name }}</div>
-                        <div class="font-medium text-gray-100">{{ Auth::user()->email }}</div>
+                        <div class="font-medium text-gray-800">{{ Auth::user()->email }}</div>
                     </div>
                 </div>
             </a>
@@ -295,8 +295,8 @@
                 } else {
                     window.location.href = `/${userSlug}`;
                 }
-                $(".divs-notification").removeClass('text-white', 'font-semibold');
-                $(".divs-notification").addClass('text-gray-400');
+                $(".divs-notification").removeClass('text-gray-900', 'font-semibold');
+                $(".divs-notification").addClass('text-gray-900');
             }
         }
     }

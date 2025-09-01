@@ -17,7 +17,7 @@
                 <textarea 
                     id="content"
                     name="content"
-                    class="block mt-1 w-full border-gray-300 bg-gray-900 border-gray-700 text-white rounded-md shadow-sm focus:border-amber-500 focus:ring-amber-500"
+                    class="block mt-1 w-full border-gray-300 bg-gray-900 border-gray-700 text-white rounded-md shadow-sm focus:border-terracota-500 focus:ring-terracota-500"
                     rows="3"
                 >{{ old('content') }}</textarea>
                 <x-input-error :messages="$errors->get('content')" class="mt-2" />
